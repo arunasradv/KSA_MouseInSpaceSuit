@@ -93,6 +93,10 @@ Change export settings in Material to Materials Viewport.
 
 Check indexes of meshes in the assets and correct if they are different (ScleraMeshIndices,FurMeshIndex)
 
+### Exporting CharacterAttachment
+
+    Export only selected mesh - no animation, no skinning. Blender 5.x can be used (the same version as for parts).
+
 # AI HELP
 
 

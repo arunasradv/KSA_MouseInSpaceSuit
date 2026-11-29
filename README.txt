@@ -2,7 +2,7 @@
 
 The mod modifies the kitten model and adds a mouse in place of the kitten head.
 The idea is that a mouse can control the astronaut suit via brain implants.
-Adds several parts (rescue wheel, mice lab module part, cucumbers).
+Adds several parts (rescue wheel, mice lab module part, cucumbers, medal).
 Contracts related to the fictional story.
 
 # Implementation status
@@ -10,15 +10,19 @@ Contracts related to the fictional story.
         Implemented as best I can at the moment. It could be improved later.
 
         - Rescue wheel - completed (raw textures).
-        - Mice lab module - not started.
-        - Cucumber - not started.
         - Dead mouse model - completed (not rigged only mesh and primary textures).
-        - Mouse saddle in the helmet - not started.
-        - Mouse model - in progress.
+        - Mouse saddle in the helmet - completed.
+        - Medal part. completed (it is for cyborg mouse for now, probably developers may use the CharacterAttachment for this purpose later anyway)
+        
+        - Cucumber - started.
+        - Mouse model - in progress (need adjust the furr and textures).
         - Cyborg mouse - in progress.
-        - Cyborg cucumber - not started.
+        
+        - Cyborg cucumber - not started. (cucumber is not so simple...)
+        - Mice lab module - not started.
         - Contracts - not started.
         - Mouse voice sound - not started.
+        
 
 # Install
 
