@@ -15,10 +15,13 @@ textures_directory = os.path.join("MouseInSpaceSuit",  "Textures")
 os.makedirs(textures_directory, exist_ok=True)
 os.system(f"cp -r 'src/Parts'/*.png '{textures_directory}/'")
 
-#Copy *.glb from /src/Parts/ into /MouseInSpaceSuit/Meshes
+#Copy *.glb and *gltf and *.bin
+#  from /src/Parts/ into /MouseInSpaceSuit/Meshes
 meshes_directory = os.path.join("MouseInSpaceSuit", "Meshes")
 os.makedirs(meshes_directory, exist_ok=True)
 os.system(f"cp -r 'src/Parts'/*.glb '{meshes_directory}/'")
+os.system(f"cp -r 'src/Parts'/*.gltf '{meshes_directory}/'")
+os.system(f"cp -r 'src/Parts'/*.bin '{meshes_directory}/'")
 
 #EXPORT FOR CHARACTERS 
 #Copy /src/Characters/Mouse/*glb into /MouseInSpaceSuit/Characters/Mouse

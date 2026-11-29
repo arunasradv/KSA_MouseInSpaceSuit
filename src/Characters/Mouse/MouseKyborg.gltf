@@ -8,7 +8,7 @@
 		{
 			"name":"Scene",
 			"nodes":[
-				253
+				252
 			]
 		}
 	],
@@ -4290,11 +4290,6 @@
 		},
 		{
 			"mesh":8,
-			"name":"model:Saddle",
-			"skin":0
-		},
-		{
-			"mesh":9,
 			"name":"model:Tongue",
 			"skin":0
 		},
@@ -4309,14 +4304,13 @@
 				248,
 				249,
 				250,
-				251,
 				241
 			],
 			"name":"DeformationSystem"
 		},
 		{
 			"children":[
-				252
+				251
 			],
 			"name":"Group",
 			"rotation":[
@@ -4392,19 +4386,6 @@
 					0,
 					0,
 					0,
-					1
-				],
-				"metallicFactor":0,
-				"roughnessFactor":0.4000000059604645
-			}
-		},
-		{
-			"name":"Saddle_mt",
-			"pbrMetallicRoughness":{
-				"baseColorFactor":[
-					0.800000011920929,
-					0.800000011920929,
-					0.800000011920929,
 					1
 				],
 				"metallicFactor":0,
@@ -4542,7 +4523,7 @@
 			]
 		},
 		{
-			"name":"Mesh.015",
+			"name":"Mesh.013",
 			"primitives":[
 				{
 					"attributes":{
@@ -4553,22 +4534,6 @@
 						"WEIGHTS_0":53
 					},
 					"indices":54,
-					"material":5
-				}
-			]
-		},
-		{
-			"name":"Mesh.013",
-			"primitives":[
-				{
-					"attributes":{
-						"POSITION":55,
-						"NORMAL":56,
-						"TEXCOORD_0":57,
-						"JOINTS_0":58,
-						"WEIGHTS_0":59
-					},
-					"indices":60,
 					"material":1
 				}
 			]
@@ -5202,52 +5167,6 @@
 		{
 			"bufferView":49,
 			"componentType":5126,
-			"count":286,
-			"max":[
-				0.1073499545454979,
-				0.7441449165344238,
-				0.1104038804769516
-			],
-			"min":[
-				-0.1073499545454979,
-				0.5159372687339783,
-				-0.11114861816167831
-			],
-			"type":"VEC3"
-		},
-		{
-			"bufferView":50,
-			"componentType":5126,
-			"count":286,
-			"type":"VEC3"
-		},
-		{
-			"bufferView":51,
-			"componentType":5126,
-			"count":286,
-			"type":"VEC2"
-		},
-		{
-			"bufferView":52,
-			"componentType":5121,
-			"count":286,
-			"type":"VEC4"
-		},
-		{
-			"bufferView":53,
-			"componentType":5126,
-			"count":286,
-			"type":"VEC4"
-		},
-		{
-			"bufferView":54,
-			"componentType":5123,
-			"count":1044,
-			"type":"SCALAR"
-		},
-		{
-			"bufferView":55,
-			"componentType":5126,
 			"count":43,
 			"max":[
 				0.005950950551778078,
@@ -5262,31 +5181,31 @@
 			"type":"VEC3"
 		},
 		{
-			"bufferView":56,
+			"bufferView":50,
 			"componentType":5126,
 			"count":43,
 			"type":"VEC3"
 		},
 		{
-			"bufferView":57,
+			"bufferView":51,
 			"componentType":5126,
 			"count":43,
 			"type":"VEC2"
 		},
 		{
-			"bufferView":58,
+			"bufferView":52,
 			"componentType":5121,
 			"count":43,
 			"type":"VEC4"
 		},
 		{
-			"bufferView":59,
+			"bufferView":53,
 			"componentType":5126,
 			"count":43,
 			"type":"VEC4"
 		},
 		{
-			"bufferView":60,
+			"bufferView":54,
 			"componentType":5123,
 			"count":168,
 			"type":"SCALAR"
@@ -5588,80 +5507,44 @@
 		},
 		{
 			"buffer":0,
-			"byteLength":3432,
+			"byteLength":516,
 			"byteOffset":658984,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteLength":3432,
-			"byteOffset":662416,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":2288,
-			"byteOffset":665848,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":1144,
-			"byteOffset":668136,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":4576,
-			"byteOffset":669280,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":2088,
-			"byteOffset":673856,
-			"target":34963
-		},
-		{
-			"buffer":0,
 			"byteLength":516,
-			"byteOffset":675944,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":516,
-			"byteOffset":676460,
+			"byteOffset":659500,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":344,
-			"byteOffset":676976,
+			"byteOffset":660016,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":172,
-			"byteOffset":677320,
+			"byteOffset":660360,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":688,
-			"byteOffset":677492,
+			"byteOffset":660532,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":336,
-			"byteOffset":678180,
+			"byteOffset":661220,
 			"target":34963
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":678516,
+			"byteLength":661556,
 			"uri":"MouseKyborg.bin"
 		}
 	]

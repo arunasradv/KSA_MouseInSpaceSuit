@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Assets>    
+<Assets>
     <File Id="MouseKyborg" Path="Characters/Mouse/MouseKyborg.gltf"/>
     <GltfFile Id="MouseKyborgGlb">
         <Source Ref="MouseKyborg"/>
@@ -16,14 +16,14 @@
         </ScleraMeshIndices>
         <HeadMeshIndices>
             <MeshIndex Value="0"/>
-            <MeshIndex Value="1"/>           
-            <MeshIndex Value="2"/>           
+            <MeshIndex Value="1"/>
+            <MeshIndex Value="2"/>
             <MeshIndex Value="3"/>
             <MeshIndex Value="5"/>
             <MeshIndex Value="6"/>
             <MeshIndex Value="7"/>
             <MeshIndex Value="8"/>
-            <MeshIndex Value="9"/>
+            <!-- <MeshIndex Value="9"/> -->
         </HeadMeshIndices>
         <SuitMeshIndices>
             <MeshIndex Value="4"/>
@@ -31,7 +31,7 @@
     </CharacterCore>
 
     <Texture Id="MouseKyborg_A" Path="Textures/mouse_Diffuse.png" Category="Default"/>
-    <Texture Id="MouseKyborgAoRoughMetallic" Path="Textures/mouse_PBR.png" Category="Default"/>   
+    <Texture Id="MouseKyborgAoRoughMetallic" Path="Textures/mouse_PBR.png" Category="Default"/>
     <Texture Id="MouseKyborg_N" Path="Textures/mouse_Normal.png" Category="Default"/>
     <PbrMaterial Id="MouseKyborg_mt">
         <Diffuse Ref="MouseKyborg_A"/>
@@ -46,11 +46,67 @@
     </CharacterTextures>
 
     <Texture Id="MouseKyborgFur" Path="Textures/MouseKyborgFur.png" Category="Default"/>
-     <CharacterFur Id="CharacterFur" Modify="Patch">
+    <CharacterFur Id="CharacterFur" Modify="Patch">
         <FurMeshIndex Value="5"/>
         <FurShellDepth Value="2"/>
         <FurMaskTexture Ref="MouseKyborgFur"/>
     </CharacterFur>
+
+    <Texture Id="Saddle_A" Path="Textures/Saddle_Diffuse.png" Category="Default"/>
+    <Texture Id="SaddleAoRoughMetallic" Path="Textures/Saddle_PBR.png" Category="Default"/>
+    <Texture Id="Saddle_N" Path="Textures/Saddle_Normal.png" Category="Default"/>
+    <PbrMaterial Id="Saddle_mt">
+        <Diffuse Ref="Saddle_A"/>
+        <Normal Ref="Saddle_N"/>
+        <AoRoughMetal Ref="SaddleAoRoughMetallic"/>
+    </PbrMaterial>
+
+    <File Id="MouseSaddle" Path="Characters/Mouse/MouseSaddle.gltf"/>
+    <GltfFile Id="MouseSaddleGlb">
+        <Source Ref="MouseSaddle"/>
+    </GltfFile>
+
+    <CharacterAttachment Id="MouseSaddleAttachment">
+        <Source Ref="MouseSaddleGlb"/>
+        <Socket Name="FaceJoint_M"/>
+        <Materials>
+            <PbrMaterial Ref="Saddle_mt"/>
+        </Materials>
+        <Transform>
+            <Position X="-1.1" Y="0" Z="-1.7"/>
+            <Rotation X="1.5708" Y="0" Z="1.5708"/>
+            <Scale X="100" Y="100" Z="100"/>
+        </Transform>
+        <AttachmentType>Cosmetic</AttachmentType>
+    </CharacterAttachment>
+
+    <File Id="DefaultMedal" Path="Meshes/DefaultMedal.gltf"/>
+    <GltfFile Id="DefaultMedalGlb">
+        <Source Ref="DefaultMedal"/>
+    </GltfFile>
+
+    <Texture Id="DefaultMedal_A" Path="Textures/DefaultMedal_Diffuse.png" Category="Default"/>
+    <Texture Id="DefaultMedalAoRoughMetallic" Path="Textures/DefaultMedal_PBR.png" Category="Default"/>
+    <Texture Id="DefaultMedal_N" Path="Textures/DefaultMedal_Normal.png" Category="Default"/>
+    <PbrMaterial Id="DefaultMedal_mt">
+        <Diffuse Ref="DefaultMedal_A"/>
+        <Normal Ref="DefaultMedal_N"/>
+        <AoRoughMetal Ref="DefaultMedalAoRoughMetallic"/>
+    </PbrMaterial>
+
+     <CharacterAttachment Id="DefaultMedalAttachment">
+        <Source Ref="DefaultMedalGlb"/>
+        <Socket Name="Spine2_M"/>
+        <Materials>
+            <PbrMaterial Ref="DefaultMedal_mt"/>
+        </Materials>
+        <Transform>
+            <Position X="7" Y="0" Z="13.5"/>
+            <Rotation X="1.45" Y="0.4" Z="0"/>
+            <Scale X="100" Y="100" Z="100"/>
+        </Transform>
+        <AttachmentType>Cosmetic</AttachmentType>
+    </CharacterAttachment>
 
     <Character Id="SqueakMouse">
         <Personality Value="Neutral"/>
@@ -60,7 +116,10 @@
         <CharacterHelmet Ref="CharacterHelmetAttachment"/>
         <CharacterVisor Ref="CharacterVisorAttachment"/>
         <CharacterMMU Ref="CharacterMMUAttachment"/>
-
+        <CosmeticAttachments>
+            <CharacterAttachment Ref="MouseSaddleAttachment"/>
+            <CharacterAttachment Ref="DefaultMedalAttachment"/>
+        </CosmeticAttachments>
         <CharacterFur Ref="CharacterFur"/>
         <CharacterExpressions Ref="CharacterExpressions"/>
         <CharacterMMUAnimations Ref="CharacterMMUAnimations"/>
