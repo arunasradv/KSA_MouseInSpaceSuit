@@ -68,13 +68,41 @@
 
     <CharacterAttachment Id="MouseSaddleAttachment">
         <Source Ref="MouseSaddleGlb"/>
-        <Socket Name="Head_M"/>
+        <Socket Name="FaceJoint_M"/>
         <Materials>
             <PbrMaterial Ref="Saddle_mt"/>
         </Materials>
         <Transform>
-            <Position X="0" Y="0" Z="0"/>
-            <Rotation X="0" Y="0" Z="0"/>
+            <Position X="-1.1" Y="0" Z="-1.7"/>
+            <Rotation X="1.5708" Y="0" Z="1.5708"/>
+            <Scale X="100" Y="100" Z="100"/>
+        </Transform>
+        <AttachmentType>Cosmetic</AttachmentType>
+    </CharacterAttachment>
+
+    <File Id="DefaultMedal" Path="Meshes/DefaultMedal.gltf"/>
+    <GltfFile Id="DefaultMedalGlb">
+        <Source Ref="DefaultMedal"/>
+    </GltfFile>
+
+    <Texture Id="DefaultMedal_A" Path="Textures/DefaultMedal_Diffuse.png" Category="Default"/>
+    <Texture Id="DefaultMedalAoRoughMetallic" Path="Textures/DefaultMedal_PBR.png" Category="Default"/>
+    <Texture Id="DefaultMedal_N" Path="Textures/DefaultMedal_Normal.png" Category="Default"/>
+    <PbrMaterial Id="DefaultMedal_mt">
+        <Diffuse Ref="DefaultMedal_A"/>
+        <Normal Ref="DefaultMedal_N"/>
+        <AoRoughMetal Ref="DefaultMedalAoRoughMetallic"/>
+    </PbrMaterial>
+
+     <CharacterAttachment Id="DefaultMedalAttachment">
+        <Source Ref="DefaultMedalGlb"/>
+        <Socket Name="Spine2_M"/>
+        <Materials>
+            <PbrMaterial Ref="DefaultMedal_mt"/>
+        </Materials>
+        <Transform>
+            <Position X="7" Y="0" Z="13.5"/>
+            <Rotation X="1.45" Y="0.4" Z="0"/>
             <Scale X="100" Y="100" Z="100"/>
         </Transform>
         <AttachmentType>Cosmetic</AttachmentType>
@@ -90,6 +118,7 @@
         <CharacterMMU Ref="CharacterMMUAttachment"/>
         <CosmeticAttachments>
             <CharacterAttachment Ref="MouseSaddleAttachment"/>
+            <CharacterAttachment Ref="DefaultMedalAttachment"/>
         </CosmeticAttachments>
         <CharacterFur Ref="CharacterFur"/>
         <CharacterExpressions Ref="CharacterExpressions"/>
