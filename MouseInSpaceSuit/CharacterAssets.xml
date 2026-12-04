@@ -48,7 +48,7 @@
     <Texture Id="MouseKyborgFur" Path="Textures/MouseKyborgFur.png" Category="Default"/>
     <CharacterFur Id="CharacterFur" Modify="Patch">
         <FurMeshIndex Value="5"/>
-        <FurShellDepth Value="2"/>
+        <FurShellDepth Value="0.2"/>
         <FurMaskTexture Ref="MouseKyborgFur"/>
     </CharacterFur>
 

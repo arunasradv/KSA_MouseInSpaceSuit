@@ -7291,7 +7291,7 @@
       <LifetimeDose Sv="0" />
       <AcuteDoseTime Nanos="135736881201" />
     </Kitten>
-    <Kitten Name="Kokins" Character="SqueakMouse" AssignedVehicleId="EVA" MissionCount="1" KIA="false">
+    <Kitten Name="Yelp" Character="SqueakMouse" AssignedVehicleId="EVA" MissionCount="1" KIA="false">
       <CurrentMissionStartTime Nanos="18619554135" />
       <TotalMissionTime Nanos="18619554135" />
       <TravelledMeters M="33.8703" />
@@ -7318,7 +7318,7 @@
       <LifetimeDose Sv="0" />
       <AcuteDoseTime Nanos="135736881201" />
     </Kitten>
-    <Kitten Name="Namoss" Character="SqueakMouse" AssignedVehicleId="1119" MissionCount="1" KIA="false">
+    <Kitten Name="Squeak" Character="SqueakMouse" AssignedVehicleId="1119" MissionCount="1" KIA="false">
       <CurrentMissionStartTime Nanos="18619554135" />
       <TotalMissionTime Nanos="18619554135" />
       <TravelledMeters M="0.0152" />
@@ -7368,7 +7368,7 @@
       <TravelledMeters M="0" />
       <FastestSpeed M="0" />
     </Kitten>
-    <Kitten Name="Faford" Character="SqueakMouse" MissionCount="0" KIA="false">
+    <Kitten Name="Grate" Character="SqueakMouse" MissionCount="0" KIA="false">
       <TotalMissionTime />
       <TravelledMeters M="0" />
       <FastestSpeed M="0" />
@@ -7378,7 +7378,7 @@
       <TravelledMeters M="0" />
       <FastestSpeed M="0" />
     </Kitten>
-    <Kitten Name="Favyn" Character="SqueakMouse" MissionCount="0" KIA="false">
+    <Kitten Name="Whine" Character="SqueakMouse" MissionCount="0" KIA="false">
       <TotalMissionTime />
       <TravelledMeters M="0" />
       <FastestSpeed M="0" />
@@ -7388,7 +7388,7 @@
       <TravelledMeters M="0" />
       <FastestSpeed M="0" />
     </Kitten>
-    <Kitten Name="Gomoss" Character="SqueakMouse" MissionCount="0" KIA="false">
+    <Kitten Name="Peep" Character="SqueakMouse" MissionCount="0" KIA="false">
       <TotalMissionTime />
       <TravelledMeters M="0" />
       <FastestSpeed M="0" />
