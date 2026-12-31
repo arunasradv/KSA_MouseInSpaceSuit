@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Assets>
+    <MeshAtlas Id="CucumberA_MeshAtlas" Path="Meshes/Cucumber.glb"/>
+    <Texture Id="CucumberA_TextureAtlas_Diffuse" Path="Textures/CucumberA_Diffuse.png" Category="Vessel" />
+    <Texture Id="CucumberA_TextureAtlas_Normal" Path="Textures/CucumberA_Normal.png" Category="Vessel" />
+    <Texture Id="CucumberA_TextureAtlas_PBR" Path="Textures/CucumberA_R.png" Category="Vessel" />    
+    <PbrMaterial Id="CucumberA_Material">
+        <Diffuse Ref="CucumberA_TextureAtlas_Diffuse" />
+        <Normal Ref="CucumberA_TextureAtlas_Normal" />
+        <AoRoughMetal Ref="CucumberA_TextureAtlas_PBR" />
+    </PbrMaterial>   
+     <SubPart Id="Cucumber_SubPart">
+        <Components>
+          <PartModel Key="Cucumber_PartModel">
+              <Mesh Ref="Cucumber"/>
+              <Material Ref="CucumberA_Material"/>
+          </PartModel>
+          <MeshView>
+              <Mesh Ref="Cucumber_VM"/>
+          </MeshView> 
+        </Components>      
+    </SubPart>  
+    <Part Id="Cucumber" DisplayName="Cucumber Green">
+      <SubParts>
+        <SubPart Key="Cucumber_SubPart1" Ref="Cucumber_SubPart">
+          <Transform>
+            <Position X="0.0" Y="0.0" Z="0.0" />
+            <Scale X="0.001" Y="0.001" Z="0.001" />
+          </Transform>
+        </SubPart>
+      </SubParts>
+      <Connectors>
+         <Connector>
+          <Transform>
+            <Position X="0.075" Y="0.0" Z="0.0" />
+             <Scale X="1" Y="1" Z="1" />
+          </Transform>
+        </Connector>
+      </Connectors>
+      <Components>
+        <Collider Key="Collider1">
+          <Colliders>
+            <Cylinder Key="CylinderCollider1">
+              <LocationAsmb X="0" Y="0" Z="0" />
+              <Collider2Asmb X="-3.1416" Y="0" Z="1.5708" />
+              <LengthY M="0.15" />
+              <Radius M="0.15" />
+            </Cylinder>
+          </Colliders>
+        </Collider>
+      </Components>
+    </Part>
+</Assets>

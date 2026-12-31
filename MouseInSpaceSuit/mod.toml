@@ -5,5 +5,5 @@
 
 # the name for the mod
 name = "KittenMouseSpaceSuit"
-assets = ["CharacterAssets.xml", "Situations.xml", "TorusAAssets.xml","TorusAGameData.xml","DeadMouseAAssets.xml","DeadMouseAGameData.xml"]
+assets = ["CharacterAssets.xml", "Situations.xml", "TorusAAssets.xml","TorusAGameData.xml","DeadMouseAAssets.xml","DeadMouseAGameData.xml","CucumberAAssets.xml","CucumberAGameData.xml"]
 systems = ["EarthOnlyAndMouse.xml"]
